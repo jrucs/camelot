@@ -80,3 +80,23 @@ Better Angels of Our Nature
 Moat
 
 ## Spell
+
+
+Atavism 
+Dawn treader
+Barabas
+Religion game small gods style. 
+Arthur king
+Pillar of salt.  Creature now 0/1 can’t attack. Reference Star Trek episode
+Sufi mystic
+Nihilist. Can block any number
+Muslim evangelical
+Man from mars Heinlein.  Good.  Also think about Job
+Cheese makers.  What have the romans ever done for us?
+Mormon missionary
+Arbitrary divine edict — mold quote
+Aslan unchained. 
+Pascal’s wager.  The correct answer was… South Park. 
+Andalusian relic
+Hipster hassidim 
+Divine retribution 
