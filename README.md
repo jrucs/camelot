@@ -19,3 +19,6 @@ Evil
 * Zero Sum
 * Discard
 * Damage
+
+## Alternative
+Small Gods style with different religions.  Goal is to get believers to become more powerful.  Convert / destroy opponents believers.
