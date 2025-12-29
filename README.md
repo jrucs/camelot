@@ -22,3 +22,15 @@ Evil
 
 ## Alternative
 Small Gods style with different religions.  Goal is to get believers to become more powerful.  Convert / destroy opponents believers.
+
+
+Wrath
+Forgiveness
+Mysticism
+
+Each player starts with 5 life and 5 disciples in play
+Life total is set to number of disciples at end of turn
+
+mormon influencer
+mormon missionary
+mormon patriarch
