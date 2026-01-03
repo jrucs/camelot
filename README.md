@@ -34,3 +34,19 @@ Life total is set to number of disciples at end of turn
 mormon influencer
 mormon missionary
 mormon patriarch
+
+
+Fraudulent faith healer
+World on fire
+Win is not to play at all
+Nontechnical morning glory 
+Grok wrong blue. Henson long
+Pacifist.  Militant.  Mystic
+Noah’s flood
+Dawkins.  Collies.  Loose tap. Gain and tack
+Israeli commando.  Zohar
+Psy op
+Gal
+Spanish On my way!   Tap to destroy mystic 
+Act oof but Avery. 
+Saint Sebastian 
