@@ -1,12 +1,14 @@
 # Good and Evil
 
-This set introduces two new elements, Good and Evil.  The design is heavily influenced by European mythology, history and Christianity.  Religious figures appear prominently.  The time setting is a parallel present day with very little technology.
+This set introduces two new elements, Good and Evil.  The design is heavily influenced by Arthurian legend.
 
 ## Elements
 
 Good
 * White
 * Order
+* Chivarly
+* Knights
 * Angels
 * Positive Sum
 * Draw
