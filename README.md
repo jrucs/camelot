@@ -1,4 +1,4 @@
-# Good and Evil
+# Legends of Arthur
 
 This set introduces two new elements, Good and Evil.  The design is heavily influenced by Arthurian legend.
 
