@@ -1,4 +1,4 @@
-# Legends of Arthur
+# Camelot
 
 A 100-card [JRUCS](https://jrucs.github.io/) card game grounded in public domain Arthurian legend—primarily Sir Thomas Malory’s *Le Morte d'Arthur* (1485)—built around simple, Old School 93/94-style effects and rich literary flavor text.
 
@@ -43,5 +43,5 @@ A 100-card [JRUCS](https://jrucs.github.io/) card game grounded in public domain
 
 ## Repository Contents
 
-* `cards/` — 100-card set CSVs (`legends-of-arthur-100.csv`, `deck-1-valorous.csv`, `deck-2-dolorous.csv`)
+* `cards/` — 100-card set CSVs (`camelot-100.csv`, `deck-1-valorous.csv`, `deck-2-dolorous.csv`)
 * `sources/` — Public domain Arthurian source texts downloaded from Project Gutenberg (centered on Sir Thomas Malory’s *Le Morte d'Arthur*)
