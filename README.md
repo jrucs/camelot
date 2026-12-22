@@ -1,6 +1,6 @@
 # Camelot
 
-A 100-card [JRUCS](https://jrucs.github.io/) card game grounded in public domain Arthurian legend—primarily Sir Thomas Malory’s *Le Morte d'Arthur* (1485)—built around simple, Old School 93/94-style effects and rich literary flavor text.
+A card game grounded in Arthurian legend—primarily Sir Thomas Malory’s *Le Morte d'Arthur* (1485)—built around simple effects and rich literary flavor text.
 
 ## Format
 
