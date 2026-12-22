@@ -36,7 +36,7 @@ It is the 6th century.  Claim the throne as the valorous Arthur or dolorous Mord
 ### Dolorous (`☾`) — *Ambition, Treachery, Doom*
 * **Identity:** Everything that unravels Camelot from without and within—Mordred’s usurpation, Morgan le Fay’s dark sorcery, blood feuds, cursed wounds, and monsters of the Waste Land. Power taken at any price.
 * **Playstyle:**
-  * **Burst, Pressure & Overflow:** Fast resource generation, aggressive attackers, and brutal **Overflow** threats.
+  * **Burst, Pressure & Overflow:** Fast resource generation, aggressive attackers, and brutal overflow threats.
   * **Direct Removal & Burn:** Unfair kills, Relic sabotage, and direct damage.
   * **Disruption & Attrition:** Hand attack, graveyard recursion, and self-healing bruisers.
   * **Win Condition:** Punish Valorous before the Round Table forms—pick off key Knights, strip cards from their 10-card hand, and close the game with Overflow monsters or direct life drain.
