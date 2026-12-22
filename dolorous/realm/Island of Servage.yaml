@@ -11,7 +11,7 @@ card:
   source: "Malory, Le Morte d'Arthur, Book VIII"
   prompt:
     - "Use an 11:19 vertical Tarot aspect ratio for the output image."
-    - "Model the exact artistic style on the c. 1250 Morgan / Maciejowski Picture Bible (art-references/flat-medieval/04-morgan-bible-c1250.jpg)."
+    - "Model the exact artistic style on the c. 1250 Morgan / Maciejowski Picture Bible (sources/art/flat-medieval/04-morgan-bible-c1250.jpg)."
     - "Strictly authentic 13th-century flat medieval French illumination on worn, organic, slightly speckled sheepskin vellum parchment—NO modern 3D shading, NO volumetric lighting, NO photorealistic portraits, NO clean digital vector borders."
     - "Use flat deep midnight lapis blue, dark vermilion-crimson, soot charcoal, verdigris, ochre, and worn silver/gold-leaf accents, bold uneven hand-drawn quill ink outlines, archaic naive medieval facial features, and chainmail hauberks where armored figures appear."
     - "Frame the central arched miniature with flat chevron-patterned dark indigo and crimson borders with tiny gothic battlements and turrets along the top of the arch; allow a spear tip, banner, or edge detail to slightly cross the frame line."
