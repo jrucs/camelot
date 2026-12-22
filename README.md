@@ -28,7 +28,7 @@ It is the 6th century.  Claim the throne as the valorous Arthur or dolorous Mord
 * **Identity:** The ideal of Camelot and the Pentecostal Oath—kingship, sworn brotherhood, sacred quests, and grace under trial. Even when outnumbered, Valorous wins by holding the line together.
 * **Playstyle:**
   * **Board Synergy & Lords:** Knights strengthen and rally one another across the battlefield.
-  * **Defense & Persistence:** *"Doesn't tap while attacking"*, damage prevention, healing, and *Range*.
+  * **Defense & Persistence:** Creatures that don't tap, damage prevention, healing, and range.
   * **Clean Answers & Tutors:** Precision removal and searching your deck for legends and sacred relics.
   * **Win Condition:** Stabilize against early ambushes, assemble a strengthened Knight formation or a legendary Relic, and outlast Dolorous in a fair fight.
   * **Weakness:** Relies on keeping its pieces alive together; vulnerable to hand disruption, direct life loss, and sweepers that break the fellowship.
