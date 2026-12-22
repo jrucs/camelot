@@ -43,5 +43,7 @@ It is the 6th century.  Claim the throne as the valorous Arthur or dolorous Mord
 
 ## Repository Contents
 
+* `valorous/` & `dolorous/` — 100 JRUCS YAML card specs organized by element and type (`realm/`, `creature/`, `relic/`, `spell/`) with the c. 1250 Morgan Picture Bible art prompt template
 * `cards/` — 100-card set CSVs (`camelot-100.csv`, `deck-1-valorous.csv`, `deck-2-dolorous.csv`)
-* `sources/` — Public domain Arthurian source texts downloaded from Project Gutenberg (centered on Sir Thomas Malory’s *Le Morte d'Arthur*)
+* `art-prototypes/` — Tarot-sized prototype cards across all 4 card types (Creature, Realm, Relic, Spell)
+* `art-references/` — Public domain 13th–15th century medieval art references (including the c. 1250 Morgan Picture Bible and c. 1400 *King Arthur* Tapestry)

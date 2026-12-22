@@ -1,0 +1,23 @@
+card:
+  id: "052"
+  name: "Castle Chariot"
+  element: Dolorous
+  base_type: Object
+  type: Realm
+  subtype: "Citadel"
+  text:
+    - "Tap to create a ☾. Pay 2☾ and tap to give target creature -1/-1 until end of turn."
+    - "\"Morgan le Fay kept her stronghold of Castle Chariot, where many a good knight was cast into dark prison.\" — Malory"
+  source: "Malory, Le Morte d'Arthur, Book VI"
+  prompt:
+    - "Use an 11:19 vertical Tarot aspect ratio for the output image."
+    - "Model the exact artistic style on the c. 1250 Morgan / Maciejowski Picture Bible (art-references/flat-medieval/04-morgan-bible-c1250.jpg)."
+    - "Strictly authentic 13th-century flat medieval French illumination on worn, organic, slightly speckled sheepskin vellum parchment—NO modern 3D shading, NO volumetric lighting, NO photorealistic portraits, NO clean digital vector borders."
+    - "Use flat deep midnight lapis blue, dark vermilion-crimson, soot charcoal, verdigris, ochre, and worn silver/gold-leaf accents, bold uneven hand-drawn quill ink outlines, archaic naive medieval facial features, and chainmail hauberks where armored figures appear."
+    - "Frame the central arched miniature with flat chevron-patterned dark indigo and crimson borders with tiny gothic battlements and turrets along the top of the arch; allow a spear tip, banner, or edge detail to slightly cross the frame line."
+    - "The card name goes in the upper left in hand-inked 13th-century gothic textura calligraphy with a small worn crimson-and-indigo illuminated initial C: Castle Chariot."
+    - "Leave the bottom-left corner blank (no cost for a Realm)."
+    - "The type line goes in the lower right in hand-inked medieval calligraphy: Realm."
+    - "Place the text box directly on the worn vellum below the miniature with faint hand-drawn red/brown ink ruling lines, containing the rules text followed by the italicized flavor quote."
+    - "Miniature scene: Obsidian fortress perched on jagged black crags. Rendered in flat 1250 Morgan Bible tempera style with zero modern polish."
+    - "Frame the entire card with a thin hand-drawn dark ink outer border."

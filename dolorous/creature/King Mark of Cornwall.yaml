@@ -1,0 +1,27 @@
+card:
+  id: "077"
+  name: "King Mark of Cornwall"
+  element: Dolorous
+  base_type: Object
+  type: Creature
+  subtype: "Legend — King"
+  cost: "2☾"
+  attack: 1
+  defense: 3
+  combat: "1/3"
+  text:
+    - "Tap to deal 1 damage to target tapped creature."
+    - "\"King Mark was the most recreant and cowardly king that ever reigned, striking ever from behind.\" — Malory"
+  source: "Malory, Le Morte d'Arthur, Book X"
+  prompt:
+    - "Use an 11:19 vertical Tarot aspect ratio for the output image."
+    - "Model the exact artistic style on the c. 1250 Morgan / Maciejowski Picture Bible (art-references/flat-medieval/04-morgan-bible-c1250.jpg)."
+    - "Strictly authentic 13th-century flat medieval French illumination on worn, organic, slightly speckled sheepskin vellum parchment—NO modern 3D shading, NO volumetric lighting, NO photorealistic portraits, NO clean digital vector borders."
+    - "Use flat deep midnight lapis blue, dark vermilion-crimson, soot charcoal, verdigris, ochre, and worn silver/gold-leaf accents, bold uneven hand-drawn quill ink outlines, archaic naive medieval facial features, and chainmail hauberks where armored figures appear."
+    - "Frame the central arched miniature with flat chevron-patterned dark indigo and crimson borders with tiny gothic battlements and turrets along the top of the arch; allow a spear tip, banner, or edge detail to slightly cross the frame line."
+    - "The card name goes in the upper left in hand-inked 13th-century gothic textura calligraphy with a small worn crimson-and-indigo illuminated initial K: King Mark of Cornwall."
+    - "The cost goes in the lower left in hand-inked medieval calligraphy: 2☾."
+    - "The type line goes in the lower right in hand-inked medieval calligraphy: Creature — 1/3."
+    - "Place the text box directly on the worn vellum below the miniature with faint hand-drawn red/brown ink ruling lines, containing the rules text followed by the italicized flavor quote."
+    - "Miniature scene: Suspicious king fingering a poisoned dagger on a dark throne. Rendered in flat 1250 Morgan Bible tempera style with zero modern polish."
+    - "Frame the entire card with a thin hand-drawn dark ink outer border."
