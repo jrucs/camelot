@@ -6,7 +6,7 @@ card:
   type: Realm
   subtype: "Fortress"
   text:
-    - "Tap to create a ☾. Pay 3☾ and tap to make target opponent discard a card (use only on your turn)."
+    - "Tap to create a ☾. Pay 3☾ and tap to make an opponent discard a card (use only on your turn)."
     - "\"Upon the thorn-tree hung threescore shields of noble knights of the Round Table whom Tarquin held in chains.\" — Malory"
   source: "Malory, Le Morte d'Arthur, Book VI"
   prompt:

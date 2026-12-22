@@ -7,7 +7,7 @@ card:
   subtype: "Sabotage"
   cost: "1☾"
   text:
-    - "Destroy target Relic. Its controller loses 2 life."
+    - "Destroy a Relic. Its controller loses 2 life."
     - "\"Morgan le Fay stole away the scabbard of Excalibur and cast it into the deepest of the lake.\" — Malory"
   source: "Malory, Le Morte d'Arthur, Book IV"
   prompt:

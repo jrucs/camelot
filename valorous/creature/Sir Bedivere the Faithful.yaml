@@ -10,7 +10,7 @@ card:
   defense: 2
   combat: "2/2"
   text:
-    - "Tap to return target Relic from your graveyard to your hand."
+    - "Tap to return a Relic from your graveyard to your hand."
     - "\"And then Sir Bedivere threw the sword as far into the water as he might; and there came an arm and an hand above the water and met it.\" — Malory"
   source: "Malory, Le Morte d'Arthur, Book XXI"
   prompt:

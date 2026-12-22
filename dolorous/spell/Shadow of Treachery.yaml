@@ -7,7 +7,7 @@ card:
   subtype: "Curse"
   cost: "1☾"
   text:
-    - "Target opponent loses 1 life for each creature in their graveyard."
+    - "An opponent loses 1 life for each creature in their graveyard."
     - "\"Thus began the great war that broke the fellowship of the Round Table forever.\" — Malory"
   source: "Malory, Le Morte d'Arthur, Book XX"
   prompt:

@@ -6,7 +6,7 @@ card:
   type: Realm
   subtype: "Citadel"
   text:
-    - "Tap to create a ☾. Pay 2☾ and tap to give target creature -1/-1 until end of turn."
+    - "Tap to create a ☾. Pay 2☾ and tap to give a creature -1/-1 until end of turn."
     - "\"Morgan le Fay kept her stronghold of Castle Chariot, where many a good knight was cast into dark prison.\" — Malory"
   source: "Malory, Le Morte d'Arthur, Book VI"
   prompt:

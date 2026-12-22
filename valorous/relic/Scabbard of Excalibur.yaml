@@ -7,7 +7,7 @@ card:
   subtype: "Relic"
   cost: "2"
   text:
-    - "Pay 1 and tap to prevent all damage dealt to target Knight."
+    - "Pay 1 and tap to prevent all damage dealt to a Knight."
     - "\"Whether is better, the sword or the scabbard? The scabbard is worth ten of the sword, for while ye have it ye shall never lose no blood.\" — Malory"
   source: "Malory, Le Morte d'Arthur, Book I"
   prompt:

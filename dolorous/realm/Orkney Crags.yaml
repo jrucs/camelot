@@ -6,7 +6,7 @@ card:
   type: Realm
   subtype: "Wastes"
   text:
-    - "Tap to create a ☾. Pay ☾ and tap to deal 1 damage to target damaged creature."
+    - "Tap to create a ☾. Pay ☾ and tap to deal 1 damage to a damaged creature."
     - "\"From the bleak isles of Orkney came fierce blood and older grudges than Camelot could mend.\" — Malory"
   source: "Malory, Le Morte d'Arthur, Book I"
   prompt:

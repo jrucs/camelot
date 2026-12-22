@@ -10,7 +10,7 @@ card:
   defense: 2
   combat: "3/2"
   text:
-    - "Tap to tap target Monster or Beast creature."
+    - "Tap to tap a Monster or Beast creature."
     - "\"For many a year Sir Palomides followed the Questing Beast through wood and waste without rest.\" — Malory"
   source: "Malory, Le Morte d'Arthur, Book X"
   prompt:

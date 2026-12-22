@@ -7,7 +7,7 @@ card:
   subtype: "Plot"
   cost: "1☾"
   text:
-    - "Target opponent discards two cards at random."
+    - "An opponent discards two cards at random."
     - "\"Mordred wrote false letters saying King Arthur was slain in battle, and had himself crowned at Canterbury.\" — Malory"
   source: "Malory, Le Morte d'Arthur, Book XXI"
   prompt:

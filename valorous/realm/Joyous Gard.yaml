@@ -6,7 +6,7 @@ card:
   type: Realm
   subtype: "Fortress"
   text:
-    - "Tap to create a ✠. Pay ✠ and tap to prevent the next 1 damage dealt to target Knight."
+    - "Tap to create a ✠. Pay ✠ and tap to prevent the next 1 damage dealt to a Knight."
     - "\"There Sir Launcelot kept the castle of Joyous Gard with great worship, and thither resorted many noble knights.\" — Malory"
   source: "Malory, Le Morte d'Arthur, Book XX"
   prompt:

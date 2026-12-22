@@ -7,7 +7,7 @@ card:
   subtype: "Relic"
   cost: "2"
   text:
-    - "Pay 2 and tap to give target creature +2/+0 until end of turn, or tap target Knight."
+    - "Pay 2 and tap to give a creature +2/+0 until end of turn, or tap a Knight."
     - "\"Morgan le Fay let make another sword like unto Excalibur by enchantment, that failed Arthur in his greatest need.\" — Malory"
   source: "Malory, Le Morte d'Arthur, Book IV"
   prompt:

@@ -7,7 +7,7 @@ card:
   subtype: "Relic"
   cost: "3"
   text:
-    - "Pay 2 and tap to give target Knight +3/+1 until end of turn."
+    - "Pay 2 and tap to give a Knight +3/+1 until end of turn."
     - "\"The sword was called Excalibur, that is as much to say as Cut-steel, and it gave light like thirty torches.\" — Malory"
   source: "Malory, Le Morte d'Arthur, Book I"
   prompt:

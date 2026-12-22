@@ -7,7 +7,7 @@ card:
   subtype: "Relic"
   cost: "3"
   text:
-    - "Pay 2 and tap to deal 2 damage to target creature."
+    - "Pay 2 and tap to deal 2 damage to a creature."
     - "\"Put not on this mantle, my lord, for it is sent by Morgan le Fay to burn you to coals.\" — Malory"
   source: "Malory, Le Morte d'Arthur, Book IV"
   prompt:

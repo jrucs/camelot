@@ -7,7 +7,7 @@ card:
   subtype: "Relic"
   cost: "3"
   text:
-    - "Pay 1 and tap to tap target creature."
+    - "Pay 1 and tap to tap a creature."
     - "\"She sent a horn of gold unto Camelot, enchanted so that no unfaithful lady might drink therefrom without spilling.\" — Malory"
   source: "Malory, Le Morte d'Arthur, Book VIII"
   prompt:

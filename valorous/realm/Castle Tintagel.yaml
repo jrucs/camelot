@@ -6,7 +6,7 @@ card:
   type: Realm
   subtype: "Fortress"
   text:
-    - "Tap to create a ✠. Pay 1✠ and tap to give target Knight +0/+2 until end of turn."
+    - "Tap to create a ✠. Pay 1✠ and tap to give a Knight +0/+2 until end of turn."
     - "\"The castle of Tintagil is set upon the sea, so strong that three armed men may keep the entry against the whole world.\" — Malory"
   source: "Malory, Le Morte d'Arthur, Book I"
   prompt:

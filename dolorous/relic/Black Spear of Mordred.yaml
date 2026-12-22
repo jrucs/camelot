@@ -7,7 +7,7 @@ card:
   subtype: "Relic"
   cost: "3"
   text:
-    - "Pay 3 and tap to deal 2 damage to target creature or player. If that creature is a Legend, deal 3 damage instead."
+    - "Pay 3 and tap to deal 2 damage to a creature or player. If that creature is a Legend, deal 3 damage instead."
     - "\"King Arthur smote Sir Mordred under the shield, and Mordred thrust himself up to the bur of the spear and smote his father upon the helm.\" — Malory"
   source: "Malory, Le Morte d'Arthur, Book XXI"
   prompt:

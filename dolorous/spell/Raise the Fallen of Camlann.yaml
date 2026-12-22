@@ -7,7 +7,7 @@ card:
   subtype: "Necromancy"
   cost: "1☾"
   text:
-    - "Return target Creature card from your graveyard to play. You lose 2 life."
+    - "Return a Creature card from your graveyard to play. You lose 2 life."
     - "\"Even the slain of Britain find no peace while the crown lies broken.\" — Malory"
   source: "Malory, Le Morte d'Arthur, Book XXI"
   prompt:

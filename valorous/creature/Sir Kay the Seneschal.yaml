@@ -10,7 +10,7 @@ card:
   defense: 2
   combat: "2/2"
   text:
-    - "Tap to give target Knight +1/+1 until end of turn."
+    - "Tap to give a Knight +1/+1 until end of turn."
     - "\"Sir Kay was ever sharp of tongue, yet first to mount and last to yield when Camelot called.\" — Malory"
   source: "Malory, Le Morte d'Arthur, Book I"
   prompt:

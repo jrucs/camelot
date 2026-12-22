@@ -7,7 +7,7 @@ card:
   subtype: "Relic"
   cost: "4"
   text:
-    - "All Knights you control get +1/+1. Tap to untap target Knight."
+    - "All Knights you control get +1/+1. Tap to untap a Knight."
     - "\"It was made in tokening of the roundness of the world, for by the Round Table is the world signified by right.\" — Malory"
   source: "Malory, Le Morte d'Arthur, Book XIV"
   prompt:

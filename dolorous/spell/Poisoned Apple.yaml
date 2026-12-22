@@ -7,7 +7,7 @@ card:
   subtype: "Plot"
   cost: "1☾"
   text:
-    - "Target creature gets -3/-3 until end of turn."
+    - "A creature gets -3/-3 until end of turn."
     - "\"Sir Pinel poisoned the apples for the hate of Sir Gawain, yet Sir Patrise ate thereof and fell dead upon the floor.\" — Malory"
   source: "Malory, Le Morte d'Arthur, Book XVIII"
   prompt:

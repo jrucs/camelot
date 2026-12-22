@@ -6,7 +6,7 @@ card:
   type: Realm
   subtype: "Ruins"
   text:
-    - "Tap to create a ☾. Pay 2☾ and tap to return target Creature from your graveyard to the top of your deck."
+    - "Tap to create a ☾. Pay 2☾ and tap to return a Creature from your graveyard to the top of your deck."
     - "\"There stood thirty great knights, more by a yard than any man that ever he had seen, grinning and gnashing at him.\" — Malory"
   source: "Malory, Le Morte d'Arthur, Book VI"
   prompt:

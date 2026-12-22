@@ -6,7 +6,7 @@ card:
   type: Realm
   subtype: "Sanctuary"
   text:
-    - "Tap to create a ✠. Pay 2✠ and tap to heal target creature."
+    - "Tap to create a ✠. Pay 2✠ and tap to heal a creature."
     - "\"I will into the vale of Avilion to heal me of my grievous wound.\" — Malory"
   source: "Malory, Le Morte d'Arthur, Book XXI"
   prompt:

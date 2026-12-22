@@ -7,7 +7,7 @@ card:
   subtype: "Blessing"
   cost: "✠"
   text:
-    - "Choose one — You gain 3 life; or prevent the next 3 damage dealt to any target."
+    - "Choose one — You gain 3 life; or prevent the next 3 damage dealt to any creature or player."
     - "\"Three queens in black hoods laid Arthur in the barge, weeping and shrieking as they rowed away.\" — Malory"
   source: "Malory, Le Morte d'Arthur, Book XXI"
   prompt:

@@ -7,7 +7,7 @@ card:
   subtype: "Judgment"
   cost: "✠"
   text:
-    - "Remove target creature from the game. Its controller gains life equal to its power."
+    - "Remove a creature from the game. Its controller gains life equal to its power."
     - "\"Ride hence from my court, false knight, and never more look upon the Round Table.\" — Malory"
   source: "Malory, Le Morte d'Arthur, Book XX"
   prompt:

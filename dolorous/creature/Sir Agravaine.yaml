@@ -10,7 +10,7 @@ card:
   defense: 2
   combat: "2/2"
   text:
-    - "Tap and pay 1 life to make target opponent reveal their hand."
+    - "Tap and pay 1 life to make an opponent reveal their hand."
     - "\"Sir Agravaine had ever a privy hate unto the queen Dame Guinevere and to Sir Launcelot.\" — Malory"
   source: "Malory, Le Morte d'Arthur, Book XX"
   prompt:

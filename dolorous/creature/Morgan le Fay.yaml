@@ -10,7 +10,7 @@ card:
   defense: 3
   combat: "2/3"
   text:
-    - "Tap to tap target creature, or deal 1 damage to target creature or player."
+    - "Tap to tap a creature, or deal 1 damage to a creature or player."
     - "\"Morgan le Fay was put to school in a nunnery, and there she learned so much that she was a great clerk of necromancy.\" — Malory"
   source: "Malory, Le Morte d'Arthur, Book I"
   prompt:

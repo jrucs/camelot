@@ -6,7 +6,7 @@ card:
   type: Realm
   subtype: "Fortress"
   text:
-    - "Tap to create a ☾. Pay 1☾ and tap to give target creature +1/+0 until end of turn."
+    - "Tap to create a ☾. Pay 1☾ and tap to give a creature +1/+0 until end of turn."
     - "\"Within the walls of Dolorous Gard hung the shields of all the knights that had been vanquished there.\" — Malory"
   source: "Malory, Le Morte d'Arthur, Book VI"
   prompt:

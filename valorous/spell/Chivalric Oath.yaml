@@ -7,7 +7,7 @@ card:
   subtype: "Blessing"
   cost: "✠"
   text:
-    - "Target creature gets +2/+2 until end of turn."
+    - "A creature gets +2/+2 until end of turn."
     - "\"Always to do ladies, damosels, and gentlewomen succour, upon pain of death.\" — Malory"
   source: "Malory, Le Morte d'Arthur, Book III"
   prompt:

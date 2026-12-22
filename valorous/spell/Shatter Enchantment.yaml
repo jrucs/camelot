@@ -7,7 +7,7 @@ card:
   subtype: "Dispel"
   cost: "1✠"
   text:
-    - "Destroy target Relic."
+    - "Destroy a Relic."
     - "\"By the sign of the cross the false glamour melted away like frost before the noon sun.\" — Malory"
   source: "Malory, Le Morte d'Arthur, Book XIV"
   prompt:
