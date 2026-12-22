@@ -6,11 +6,14 @@ It is the 6th century.  Claim the throne as the valorous Arthur or dolorous Mord
 
 * **100 unique cards** (no rarity) split into **two 50-card decks**
 * **10-card starting hand** (JRUCS standard)
-* **Deck composition (each 50-card deck):**
-  * **16 Realms** *(Object)* — Arthurian locations that tap to create `✠` or `☾`
-  * **19 Creatures** *(Object)* — Knights, monarchs, sorcerers, and monsters
-  * **4 Relics** *(Object)* — Legendary artifacts and arms
-  * **11 Spells** *(Event)* — One-time oaths, quests, ambushes, and curses
+
+## Types
+* **Object**
+  * **Realms** — Arthurian locations that tap to create `✠` or `☾`
+  * **Creatures** — Knights, monarchs, sorcerers, and monsters
+  * **Relics** — Legendary artifacts and arms
+* **Event**
+  * **Spells** — One-time oaths, quests, ambushes, and curses
 
 ---
 
