@@ -1,6 +1,6 @@
 # Public Domain Arthurian Sources
 
-All texts in this directory are US public domain editions downloaded from [Project Gutenberg](https://www.gutenberg.org/) in UTF-8 plain text.
+All texts in `texts/` are US public domain editions downloaded from [Project Gutenberg](https://www.gutenberg.org/) in UTF-8 plain text.
 
 ## Primary Focus: *Le Morte d'Arthur*
 
