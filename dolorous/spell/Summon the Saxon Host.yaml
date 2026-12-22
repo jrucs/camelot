@@ -7,7 +7,7 @@ card:
   subtype: "Muster"
   cost: "2☾"
   text:
-    - "Put two 2/1 Saxon Raider creature tokens into play (they cannot block)."
+    - "Put a Creature card from your hand directly into play. You lose 2 life."
     - "\"Mordred drew unto him much people, for with Arthur was war and strife, and with Mordred was great joy and bliss.\" — Malory"
   source: "Malory, Le Morte d'Arthur, Book XXI"
   prompt:
