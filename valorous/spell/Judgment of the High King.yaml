@@ -7,7 +7,7 @@ card:
   subtype: "Decree"
   cost: "2✠✠"
   text:
-    - "Destroy all creatures. They cannot be healed."
+    - "Destroy all creatures."
     - "\"Alas, this is a full heavy sight to see, that so many noble knights lie slain upon this field.\" — Malory"
   source: "Malory, Le Morte d'Arthur, Book XXI"
   prompt:

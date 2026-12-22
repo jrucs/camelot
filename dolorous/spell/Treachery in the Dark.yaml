@@ -7,7 +7,7 @@ card:
   subtype: "Murder"
   cost: "1☾"
   text:
-    - "Destroy a non-Dolorous creature. It cannot be healed."
+    - "Destroy a non-Dolorous creature."
     - "\"Thirteen knights came upon him unarmed in the chamber, crying 'Traitor, now art thou taken!'\" — Malory"
   source: "Malory, Le Morte d'Arthur, Book XX"
   prompt:
