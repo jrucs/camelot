@@ -1,6 +1,6 @@
 # Camelot
 
-A card game grounded in Arthurian legend—primarily Sir Thomas Malory’s *Le Morte d'Arthur* (1485)—built around simple effects and rich literary flavor text.
+A card game grounded in Arthurian legend—primarily Sir Thomas Malory’s Le Morte d'Arthur and built around simple effects and rich literary flavor text.
 
 ## Format
 
