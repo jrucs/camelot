@@ -38,12 +38,3 @@ It is the 6th century.  Claim the throne as the valorous Arthur or dolorous Mord
   * **Disruption & Attrition:** Hand attack (*Whisper of Treason*, *Shadow of Brocéliande*, *Castle of Sir Tarquin*, *Sir Agravaine*), graveyard recursion (*Raise the Fallen of Camlann*, *Chapel Perilous*), and self-healing bruisers (*The Green Knight*).
   * **Win Condition:** Punish Valorous before the Round Table forms—pick off key Knights, strip cards from their 10-card hand, and close the game with Overflow monsters or direct life drain.
   * **Weakness:** Pays its own life for power (*Camlann Field*, *Sir Agravaine*, *Raise the Fallen*, *Battle of Camlann*), and can run out of steam if Valorous stabilizes with healing and Relics.
-
----
-
-## Repository Contents
-
-* `valorous/` & `dolorous/` — 100 JRUCS YAML card specs organized by element and type (`realm/`, `creature/`, `relic/`, `spell/`) with the c. 1250 Morgan Picture Bible art prompt template
-* `cards/` — 100-card set CSVs (`camelot-100.csv`, `deck-1-valorous.csv`, `deck-2-dolorous.csv`)
-* `art-prototypes/` — Tarot-sized prototype cards across all 4 card types (Creature, Realm, Relic, Spell)
-* `art-references/` — Public domain 13th–15th century medieval art references (including the c. 1250 Morgan Picture Bible and c. 1400 *King Arthur* Tapestry)
