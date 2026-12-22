@@ -10,7 +10,7 @@ card:
   defense: 1
   combat: "2/1"
   text:
-    - "☾: Return Sir Breuse Saunce Pité to its owner's hand."
+    - "☾ to return Sir Breuse Saunce Pité to your hand."
     - "\"The most mischievous knight living, who ever fled when matched and slew the helpless without mercy.\" — Malory"
   source: "Malory, Le Morte d'Arthur, Book IX"
   prompt:

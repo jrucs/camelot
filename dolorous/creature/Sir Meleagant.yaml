@@ -10,7 +10,7 @@ card:
   defense: 2
   combat: "3/2"
   text:
-    - "☾: Sir Meleagant gains Fear (can only be blocked by Dolorous creatures) until end of turn."
+    - "☾ to give Sir Meleagant gains Fear (can only be blocked by Dolorous creatures) until end of turn."
     - "\"He lay in ambush with eightscore men of arms to carry Queen Guinevere away into the land of Gorre.\" — Malory"
   source: "Malory, Le Morte d'Arthur, Book XIX"
   prompt:

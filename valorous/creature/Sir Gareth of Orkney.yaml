@@ -10,7 +10,7 @@ card:
   defense: 2
   combat: "2/2"
   text:
-    - "✠: Sir Gareth gets +0/+1 until end of turn."
+    - "✠ to give Sir Gareth gets +0/+1 until end of turn."
     - "\"Called Beaumains in scorn by Sir Kay, yet he proved himself among the noblest knights of the Table.\" — Malory"
   source: "Malory, Le Morte d'Arthur, Book VII"
   prompt:

@@ -10,7 +10,7 @@ card:
   defense: 2
   combat: "2/2"
   text:
-    - "✠: Prevent the next 1 damage dealt to Knight of the White Shield."
+    - "✠ to prevent the next 1 damage dealt to Knight of the White Shield."
     - "\"Clad in unblemished white, he swore never to do outrage nor murder, and always to flee treason.\" — Malory"
   source: "Malory, Le Morte d'Arthur, Book III"
   prompt:

@@ -10,7 +10,7 @@ card:
   defense: 2
   combat: "2/2"
   text:
-    - "☾: Knight of the Black Shield gets +1/+0 until end of turn."
+    - "☾ to give Knight of the Black Shield +1/+0 until end of turn."
     - "\"No device he bore upon his sable shield, for his deeds needed no heraldry.\" — Malory"
   source: "Malory, Le Morte d'Arthur, Book VII"
   prompt:

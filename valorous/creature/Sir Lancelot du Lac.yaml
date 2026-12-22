@@ -10,7 +10,7 @@ card:
   defense: 3
   combat: "4/3"
   text:
-    - "✠: Sir Lancelot gets +1/+0 until end of turn."
+    - "✠ to give Sir Lancelot gets +1/+0 until end of turn."
     - "\"Ah, Sir Launcelot, thou were head of all Christian knights, and never matched of earthly knight's hand.\" — Malory"
   source: "Malory, Le Morte d'Arthur, Book XXI"
   prompt:

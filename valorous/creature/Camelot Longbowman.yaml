@@ -10,7 +10,7 @@ card:
   defense: 1
   combat: "1/1"
   text:
-    - "Range."
+    - "Ranged."
     - "\"The gates of Camelot never sleep, and no traitor passes unchallenged.\" — Malory"
   source: "Malory, Le Morte d'Arthur, Book XX"
   prompt:
