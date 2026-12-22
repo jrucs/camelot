@@ -4,8 +4,8 @@ It is the 6th century.  Claim the throne as the valorous Arthur or dolorous Mord
 
 ## Format
 
-* **100 unique cards** (no rarity) split into **two 50-card decks**
-* **10-card starting hand** (JRUCS standard)
+* **100 unique cards** split into **two 50-card decks**
+* **10-card starting hand**
 
 ## Types
 * **Object**
