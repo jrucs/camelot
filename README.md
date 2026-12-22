@@ -1,6 +1,6 @@
 # Camelot
 
-A card game grounded in Arthurian legend—primarily Sir Thomas Malory’s Le Morte d'Arthur and built around simple effects and rich literary flavor text.
+It is the 6th century.  Claim the throne as the valorous Arthur or dolorous Mordred.
 
 ## Format
 
