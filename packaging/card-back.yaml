@@ -1,0 +1,11 @@
+card_back:
+  title: "JRUCS Camelot — Card Back"
+  reversible: true
+  prompt:
+    - "Use an 11:19 / 9:16 vertical Tarot aspect ratio for a printable tabletop card back."
+    - "Model the exact flat medieval illumination style, pigment wear, and border craft on the c. 1250 Morgan Picture Bible (sources/art/flat-medieval/04-morgan-bible-c1250.jpg) and the JRUCS Camelot front cover (packaging/cover.jpg)."
+    - "CRITICAL: Strictly 180-degree rotationally symmetric (reversible top-to-bottom and left-to-right) with NO text or letters anywhere so cards cannot be distinguished by orientation when shuffled."
+    - "Strictly flat 2D medieval tempera illumination on worn, full-bleed aged sheepskin vellum—bold hand-drawn quill ink outlines, flat opaque mineral pigments (lapis ultramarine blue, madder crimson, verdigris green, bone white) and worn burnished gold leaf—ZERO modern 3D bevels, ZERO metallic CGI reflections, ZERO photorealism."
+    - "Outer frame: crisp full-bleed aged vellum margin enclosing an ornate double border of flat lapis-and-crimson chevron bands, gold-leaf corner rosettes, and subtle gothic trefoil arches mirrored at top and bottom."
+    - "Inner field: a rich flat geometric medieval diamond-and-cross diaper tapestry pattern in deep lapis blue and madder crimson with tiny worn gold-leaf stars."
+    - "Central emblem: a bold symmetric medieval Round Table circular medallion in burnished gold leaf and ivory at the exact center, enclosing two crossed medieval broadswords, with mirrored heraldic red Knight's Crosses (✠) and pale silver Crescent Moons (☾) balanced symmetrically at the top/bottom and left/right points of the medallion."
